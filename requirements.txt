@@ -1,2 +1,3 @@
 strands-agents[ollama]
 python-dotenv
+pytest
