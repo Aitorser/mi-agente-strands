@@ -1,7 +1,6 @@
-# Configuracion local del agente
-
-.venv/
+# .gitignore
 .env
+.venv/
 __pycache__/
-*.pyc
+.pytest_cache/
 workspace/
