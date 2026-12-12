@@ -1,0 +1,7 @@
+# Configuracion local del agente
+
+.venv/
+.env
+__pycache__/
+*.pyc
+workspace/
